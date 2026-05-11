@@ -1,0 +1,5 @@
+sku,name,unit_type,category,quantity,min_threshold
+STL-12MM,Steel Rod 12mm,kg,Raw Material,500,100
+ALU-SHT,Aluminium Sheet,pcs,Raw Material,200,50
+PKG-BOX-L,Cardboard Box L,pcs,Packaging,1000,200
+NEW-SKU-1,New Sample Item,pcs,Consumables,75,20
